@@ -9,3 +9,6 @@ Consultar:
 - [Cómo configurar tu variable $PATH en Linux](https://opensource.com/article/17/6/set-path-linux)
 
 - +Q-16
+
+## BREAKPOINT 2026
+[.](https://www.boot.dev/breakpoint/2026/lastingtower23)
